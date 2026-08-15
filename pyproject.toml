@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lfx-olostep"
+version = "0.1.0"
+description = "Olostep components for Langflow — web scraping, crawling, search, and AI-grounded answers."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Olostep"}]
+keywords = ["langflow", "lfx", "olostep", "web-scraping", "crawling", "search"]
+dependencies = [
+    "olostep",
+]
+
+[project.urls]
+Homepage = "https://www.olostep.com"
+Repository = "https://github.com/olostep-api/lfx-olostep"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["components*"]
+
+[tool.setuptools.package-data]
+"*" = ["extension.json"]
+
+[tool.langflow.extension]
+manifest = "extension.json"
+
+[project.entry-points."langflow.extensions"]
+lfx_olostep = "components.lfx_olostep"

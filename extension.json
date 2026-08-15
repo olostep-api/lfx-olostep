@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.langflow.org/extension/v1.json",
+  "id": "lfx-olostep",
+  "version": "0.1.0",
+  "name": "Olostep",
+  "description": "Olostep components for Langflow — web scraping, crawling, search, and AI-grounded answers.",
+  "lfx": {
+    "compat": [
+      "1"
+    ]
+  },
+  "bundles": [
+    {
+      "name": "lfx_olostep",
+      "path": "components/lfx_olostep",
+      "display_name": "Olostep",
+      "icon": "Package"
+    }
+  ]
+}
